@@ -4,6 +4,11 @@ All notable changes to lolabot. Each release is also published on
 [GitHub Releases](https://github.com/23blocks-OS/lolabot/releases) with the same notes.
 Versions follow [Semantic Versioning](https://semver.org/).
 
+## [1.3.2] — 2026-11-28
+
+### Docs
+- README: a "mental model" section. AI Maestro is the container and orchestrator, agents come in types, and lolabot is the framework for the Lola type (skills only), a template that each instance then owns.
+
 ## [1.3.1] — 2026-10-28
 
 ### Security: review and updates, 2026-10-28

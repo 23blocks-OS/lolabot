@@ -8,6 +8,20 @@
 
 ---
 
+## The mental model
+
+- **AI Maestro is the container and the orchestrator.** It runs agents, keeps a list of them, connects their devices
+  and lets them message each other, on one machine or on many.
+- **Agents come in types.** A type is a set of skills, and sometimes parts that run beside the agent's session.
+  AI Maestro runs every type the same way.
+- **lolabot is the framework for the Lola type: skills only.** A Lola agent is one session of its program (Claude
+  Code) in its own folder, with the card, tools, skills and memory that lolabot gives. These agents run for months
+  and keep what they learn.
+- **lolabot is a template.** `setup.sh` copies its tools and skills into a new instance. After that, the instance is
+  the agent's own: updates to lolabot do not change it until you copy them in.
+- **AI Maestro is optional.** Without it, the agent works alone with Claude Code. With it, the agent gets persistent
+  memory across sessions, messaging with other agents, devices and more than one machine.
+
 ## Why Lola?
 
 Lola is a batteries-included AI Chief of Staff. She handles email, remembers everything, manages your tasks, and keeps your files organized. Clone the repo, run `setup.sh`, and point Claude Code at it — she's ready in minutes.
