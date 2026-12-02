@@ -4,6 +4,10 @@ All notable changes to lolabot. Each release is also published on
 [GitHub Releases](https://github.com/23blocks-OS/lolabot/releases) with the same notes.
 Versions follow [Semantic Versioning](https://semver.org/).
 
+## Unreleased
+
+- `tools/heic-convert.sh`: the transport folder can be moved with `LOLABOT_TRANSPORT` (default `/srv/fileserver/transport`), like the output folder with `LOLABOT_HEIC_OUTPUT`.
+
 ## [1.3.2] — 2026-11-28
 
 ### Docs

@@ -9,7 +9,7 @@
 set -euo pipefail
 
 LOLABOT_HOME="${LOLABOT_HOME:-$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)}"
-TRANSPORT="/srv/fileserver/transport"
+TRANSPORT="${LOLABOT_TRANSPORT:-/srv/fileserver/transport}"
 DEFAULT_OUTPUT="${LOLABOT_HEIC_OUTPUT:-/tmp/heic-converted}"
 HEIC_TTL_DAYS=7
 VENV="$LOLABOT_HOME/.venv/bin/activate"
